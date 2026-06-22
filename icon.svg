@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <radialGradient id="bibleGlow" cx="50%" cy="44%" r="58%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity=".30"/>
+      <stop offset="60%" stop-color="#00e5ff" stop-opacity=".06"/>
+      <stop offset="100%" stop-color="#00e5ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="2" y="2" width="96" height="96" rx="22" fill="#0d1f35" stroke="#f0c040" stroke-width="2"/>
+  <circle cx="50" cy="47" r="40" fill="url(#bibleGlow)"/>
+  <polygon points="50,9 52.3,14.2 57.5,16.5 52.3,18.8 50,24 47.7,18.8 42.5,16.5 47.7,14.2" fill="#f0c040" opacity=".9"/>
+  <path d="M50 35 Q33 29 15 32 L15 67 Q33 64 50 70 Z" fill="#f6edd4" stroke="#f0c040" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M50 35 Q67 29 85 32 L85 67 Q67 64 50 70 Z" fill="#fbf4e0" stroke="#f0c040" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="50" y1="35" x2="50" y2="70" stroke="#f0c040" stroke-width="2.4"/>
+  <g stroke="#caa84a" stroke-width="1.1" opacity=".75" stroke-linecap="round">
+    <line x1="21" y1="41" x2="44" y2="43"/>
+    <line x1="21" y1="47" x2="44" y2="49"/>
+    <line x1="21" y1="53" x2="44" y2="55"/>
+    <line x1="21" y1="59" x2="44" y2="60"/>
+    <line x1="56" y1="43" x2="79" y2="41"/>
+    <line x1="56" y1="49" x2="79" y2="47"/>
+    <line x1="56" y1="55" x2="79" y2="53"/>
+    <line x1="56" y1="60" x2="79" y2="59"/>
+  </g>
+</svg>
